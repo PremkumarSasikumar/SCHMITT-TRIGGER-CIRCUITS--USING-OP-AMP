@@ -61,7 +61,3 @@ R2=39 KΩ
 
   # RESULT:
 Thus a Schmitt trigger is designed and tested using op-amp IC 741.
-
-
-
-](https://github.com/PremkumarSasikumar/Design-of-Integrator-and-Differentiator/blob/main/README.md)
